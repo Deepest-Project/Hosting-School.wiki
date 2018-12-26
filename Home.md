@@ -62,5 +62,5 @@ Welcome to the Hosting-School wiki!
 
 ### Recommendation System
 | 제목 | 발표자 | 자료링크 | 요약 | 시즌3 Hosting |
-| :----------------------------------------------------------: | :--: | :--: |:--: | :--: |
+| :-----------------------: | :------: | :-----: |:--: | :--: |
 | Deep Neural Networks for Youtube Recommendation | 허재성 | [link](https://cafe.naver.com/deepestai?iframe_url=/ArticleRead.nhn%3Fclubid=29088238%26page=2%26menuid=20%26boardtype=L%26articleid=109%26referrerAllArticles=false) | - | 시즌3 Hosting |
