@@ -61,6 +61,6 @@ Welcome to the Hosting-School wiki!
 | Audio preprocessing with TTS | 서수빈 | [link](https://cafe.naver.com/deepestai?iframe_url=/ArticleRead.nhn%3Fclubid=29088238%26page=2%26menuid=20%26boardtype=L%26articleid=108%26referrerAllArticles=false) | - | 시즌3 Hosting |
 
 ### Recommendation System
-| 제목 | 발표자 &nbsp &nbsp| 자료링크 | 요약 &nbsp | 시즌3 Hosting |
+| 제목 | 발표자 &nbsp; &nbsp; | 자료링크 | 요약 &nbsp | 시즌3 Hosting |
 | :-----------------------: | :------: | :-----: |:--: | :--: |
 | Deep Neural Networks for Youtube Recommendation | 허재성 | [link](https://cafe.naver.com/deepestai?iframe_url=/ArticleRead.nhn%3Fclubid=29088238%26page=2%26menuid=20%26boardtype=L%26articleid=109%26referrerAllArticles=false) | - | 시즌3 Hosting |
